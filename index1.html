@@ -1,0 +1,677 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Ceylon Spinel Sri Lanka | Natural Gemstones</title>
+
+<meta name="description" content="Discover the beauty of Ceylon Spinel. Sri Lankan natural spinel gemstones, collector specimens and bespoke gemstone inquiries.">
+
+<style>
+:root {
+  --bg: #100b12;
+  --surface: #1b121c;
+  --card: #251923;
+  --gold: #d7b16c;
+  --crimson: #a82450;
+  --plum: #542044;
+  --white: #fffaf5;
+  --muted: #c8b9c2;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  background: var(--bg);
+  color: var(--white);
+  line-height: 1.7;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Navigation */
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(16,11,18,.95);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(215,177,108,.3);
+}
+
+.nav {
+  max-width: 1200px;
+  margin: auto;
+  padding: 12px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand img {
+  width: 52px;
+  height: 52px;
+  object-fit: contain;
+  border-radius: 6px;
+}
+
+.brand-title {
+  font-size: 19px;
+  letter-spacing: 2px;
+  color: var(--gold);
+}
+
+.brand-sub {
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  letter-spacing: 4px;
+  color: var(--muted);
+}
+
+.nav-links {
+  display: flex;
+  gap: 28px;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+}
+
+.nav-links a:hover {
+  color: var(--gold);
+}
+
+/* Cover */
+
+.cover {
+  min-height: 590px;
+  display: grid;
+  grid-template-columns: 45% 55%;
+  align-items: center;
+  text-align: left;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(48, 16, 39, 0.96) 0%,
+      rgba(55, 19, 43, 0.90) 32%,
+      rgba(55, 19, 43, 0.58) 49%,
+      rgba(20, 12, 27, 0.08) 100%
+    ),
+    url("ceylon_spinel_cover.jpeg") center/cover no-repeat;
+
+  padding: 70px max(25px, calc((100vw - 1150px)/2));
+  border-bottom: 1px solid rgba(215,177,108,.45);
+}
+
+.cover-content {
+  max-width: 600px;
+  grid-column: 1;
+  text-align: left;
+}
+
+.eyebrow {
+  color: var(--gold);
+  font-family: Arial, sans-serif;
+  letter-spacing: 5px;
+  font-size: 13px;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+}
+
+.cover .eyebrow {
+  color: #e8c27e;
+  letter-spacing: 4px;
+}
+
+.cover h1 {
+  color: #fffaf5;
+  text-shadow: 0 3px 20px rgba(0,0,0,.15);
+}
+
+.cover h1 span {
+  color: #e5bd75;
+}
+
+.cover p {
+  color: #f4e5ed;
+  font-size: 18px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 13px 27px;
+  background: linear-gradient(120deg, var(--crimson), var(--plum));
+  border: 1px solid var(--gold);
+  border-radius: 5px;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  transition: .3s;
+}
+
+.btn:hover {
+  background: var(--gold);
+  color: #170e15;
+  transform: translateY(-3px);
+}
+
+/* General sections */
+
+section {
+  max-width: 1150px;
+  margin: auto;
+  padding: 75px 25px;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 38px;
+}
+
+.section-title h2 {
+  font-size: 34px;
+  font-weight: 500;
+  color: var(--gold);
+}
+
+.section-title p {
+  color: var(--muted);
+  font-family: Arial, sans-serif;
+  margin-top: 8px;
+}
+
+.gold-line {
+  width: 65px;
+  height: 2px;
+  background: var(--gold);
+  margin: 15px auto;
+}
+
+/* Logo */
+
+.logo-section {
+  text-align: center;
+}
+
+.logo-box {
+  background: #f8f5f2;
+  max-width: 370px;
+  margin: auto;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 15px 40px rgba(0,0,0,.3);
+}
+
+.logo-box img {
+  width: 100%;
+  display: block;
+}
+
+/* Collection */
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 22px;
+}
+
+.card {
+  background: linear-gradient(145deg, #281a26, #19121b);
+  border: 1px solid rgba(215,177,108,.25);
+  padding: 27px;
+  border-radius: 10px;
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: var(--gold);
+}
+
+.card h3 {
+  color: var(--gold);
+  font-size: 21px;
+  margin-bottom: 12px;
+}
+
+.card p {
+  color: var(--muted);
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+}
+
+/* Heritage */
+
+.heritage {
+  background: var(--surface);
+  border-top: 1px solid rgba(215,177,108,.15);
+  border-bottom: 1px solid rgba(215,177,108,.15);
+}
+
+.heritage-inner {
+  max-width: 1150px;
+  margin: auto;
+  padding: 65px 25px;
+}
+
+/* Contact */
+
+.contact-section {
+  text-align: center;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 18px;
+  text-align: left;
+}
+
+.contact-card {
+  padding: 23px;
+  background: var(--card);
+  border: 1px solid rgba(215,177,108,.25);
+  border-radius: 10px;
+}
+
+.contact-card h3 {
+  color: var(--gold);
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+.contact-card p,
+.contact-card a {
+  font-family: Arial, sans-serif;
+  color: var(--muted);
+  font-size: 14px;
+  display: block;
+  margin: 7px 0;
+  overflow-wrap: anywhere;
+}
+
+.contact-card a:hover {
+  color: var(--gold);
+}
+
+/* Social */
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 35px;
+}
+
+.social-links a {
+  padding: 12px 23px;
+  border: 1px solid var(--gold);
+  border-radius: 5px;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  transition: .3s;
+}
+
+.social-links a:hover {
+  background: var(--gold);
+  color: #160d14;
+}
+
+/* Footer */
+
+footer {
+  text-align: center;
+  padding: 30px 20px;
+  background: #0b080d;
+  border-top: 1px solid rgba(215,177,108,.3);
+  color: var(--muted);
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+}
+
+footer span {
+  color: var(--gold);
+}
+
+/* Floating WhatsApp */
+
+.whatsapp-float {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 99;
+  background: #20b968;
+  color: white;
+  padding: 13px 19px;
+  border-radius: 40px;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  box-shadow: 0 5px 20px rgba(0,0,0,.4);
+}
+
+.whatsapp-float:hover {
+  background: #159b53;
+}
+
+/* Mobile */
+
+@media(max-width:700px) {
+  .cover {
+    min-height: 480px;
+    grid-template-columns: 1fr;
+
+    background:
+      linear-gradient(
+        135deg,
+        rgba(48,16,39,.78),
+        rgba(35,14,35,.55)
+      ),
+      url("ceylon_spinel_cover.jpeg") center/cover no-repeat;
+
+    padding: 60px 22px;
+  }
+
+  .cover-content {
+    grid-column: 1;
+    text-align: center;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header>
+  <div class="nav">
+
+    <div class="brand">
+      <img src="ceylon_spinel_logo_transparent.png"
+           alt="Ceylon Spinel Logo">
+
+      <div>
+        <div class="brand-title">CEYLON SPINEL</div>
+        <div class="brand-sub">SRI LANKA</div>
+      </div>
+    </div>
+
+    <nav class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#collection">Collection</a>
+      <a href="#heritage">Heritage</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+  </div>
+</header>
+
+<!-- COVER IMAGE / HERO -->
+
+<main>
+
+<div class="cover" id="home">
+  <div class="cover-content">
+
+    <div class="eyebrow">
+      The Heritage of Ceylon Gemstones
+    </div>
+
+    <h1>
+      Discover the Beauty of<br>
+      Ceylon Spinel
+    </h1>
+
+    <p>
+      Natural Sri Lankan Spinel Gemstones
+      <br>
+      Elegance · Rarity · Heritage
+    </p>
+
+    <a href="#contact" class="btn">
+      Contact Us
+    </a>
+
+  </div>
+</div>
+
+<!-- BRAND LOGO -->
+
+<section class="logo-section">
+
+  <div class="section-title">
+    <h2>Our Identity</h2>
+    <div class="gold-line"></div>
+    <p>The Signature of Ceylon Spinel Sri Lanka</p>
+  </div>
+
+  <div class="logo-box">
+    <img src="ceylon_spinel_logo_transparent.png"
+         alt="Ceylon Spinel Sri Lanka">
+  </div>
+
+</section>
+
+<!-- COLLECTION -->
+
+<section id="collection">
+
+  <div class="section-title">
+    <h2>Signature Portfolio</h2>
+    <div class="gold-line"></div>
+    <p>Explore the captivating world of Sri Lankan Spinel</p>
+  </div>
+
+  <div class="grid">
+
+    <div class="card">
+      <h3>Crimson & Ruby-Tone Spinel</h3>
+      <p>
+        Discover beautiful crimson and ruby-tone
+        spinel specimens with exceptional character
+        and natural gemstone appeal.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Violet & Plum Spinel</h3>
+      <p>
+        Explore elegant violet and plum shades
+        that bring distinctive beauty to every
+        gemstone collection.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Gemstone Collection</h3>
+      <p>
+        A curated presentation of Sri Lankan
+        spinel specimens for collectors,
+        gemstone enthusiasts and jewelers.
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- HERITAGE -->
+
+<div class="heritage" id="heritage">
+
+  <div class="heritage-inner">
+
+    <div class="section-title">
+      <h2>The Heritage of Ceylon</h2>
+      <div class="gold-line"></div>
+    </div>
+
+    <div class="grid">
+
+      <div class="card">
+        <h3>Sri Lankan Gem Heritage</h3>
+        <p>
+          Sri Lanka is renowned for its rich
+          gemstone heritage and beautiful
+          natural gemstones.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Quality & Presentation</h3>
+        <p>
+          Our portfolio focuses on presenting
+          gemstone details, colour, beauty
+          and individual characteristics.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+<!-- CONTACT -->
+
+<section id="contact" class="contact-section">
+
+  <div class="section-title">
+    <h2>Contact & Inquiries</h2>
+    <div class="gold-line"></div>
+    <p>
+      Connect with Ceylon Spinel Sri Lanka
+      for gemstone inquiries and business connections.
+    </p>
+  </div>
+
+  <div class="contact-grid">
+
+    <!-- EMAIL -->
+
+    <div class="contact-card">
+      <h3>✉ Email</h3>
+
+      <a href="mailto:ceylonspinel@gmail.com">
+        ceylonspinel@gmail.com
+      </a>
+    </div>
+
+    <!-- WHATSAPP -->
+
+    <div class="contact-card">
+      <h3>WhatsApp</h3>
+
+      <a href="https://wa.me/94767158776"
+         target="_blank">
+        +94 76 715 8776
+      </a>
+
+      <a href="https://wa.me/94719759280"
+         target="_blank">
+        +94 71 975 9280
+      </a>
+    </div>
+
+    <!-- DIRECT CONTACT -->
+
+    <div class="contact-card">
+      <h3>Direct Contact</h3>
+
+      <a href="tel:+94719997772">
+        +94 71 999 7772
+      </a>
+    </div>
+
+    <!-- LOCATION -->
+
+    <div class="contact-card">
+      <h3>Brand & Origin</h3>
+
+      <p>Ceylon Spinel</p>
+      <p>Sri Lanka</p>
+    </div>
+
+  </div>
+
+  <!-- SOCIAL MEDIA -->
+
+  <div class="section-title" style="margin-top:55px;">
+    <h2>Connect With Us</h2>
+    <div class="gold-line"></div>
+    <p>Follow our brand and stay connected.</p>
+  </div>
+
+  <div class="social-links">
+
+    <a href="https://www.linkedin.com/in/ceylon-spinel-15a543457/"
+       target="_blank" rel="noopener">
+       LinkedIn
+    </a>
+
+    <a href="https://web.facebook.com/profile.php?id=100063739943379&sk=about"
+       target="_blank" rel="noopener">
+       Facebook
+    </a>
+
+    <a href="https://wa.me/94767158776"
+       target="_blank" rel="noopener">
+       WhatsApp
+    </a>
+
+    <a href="mailto:ceylonspinel@gmail.com">
+       Email Us
+    </a>
+
+  </div>
+
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+  <p>
+    © <span id="year"></span>
+    <span>Ceylon Spinel Sri Lanka</span>
+    · All Rights Reserved.
+  </p>
+</footer>
+
+<!-- FLOATING WHATSAPP -->
+
+<a class="whatsapp-float"
+   href="https://wa.me/94767158776"
+   target="_blank"
+   rel="noopener">
+   WhatsApp Us
+</a>
+
+<script>
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+</script>
+
+</body>
+</html>

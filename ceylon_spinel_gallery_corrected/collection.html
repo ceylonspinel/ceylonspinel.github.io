@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Explore the spinel colour gallery at Ceylon Spinel Sri Lanka.">
+<title>Spinel Colour Gallery | Ceylon Spinel Sri Lanka</title>
+<style>
+:root{--bg:#0c090f;--panel:#1b1420;--gold:#d9b775;--cream:#f3e3c3;--muted:#c6bbc7;--line:#493747}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#fff;font-family:Georgia,serif}a{color:inherit;text-decoration:none}
+header{position:sticky;top:0;z-index:5;background:#0c090fee;backdrop-filter:blur(12px);border-bottom:1px solid #d9b77545}
+nav{max-width:1220px;margin:auto;padding:14px 25px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{color:var(--gold);font-size:16px;letter-spacing:2px}.brand small{display:block;color:var(--muted);font:9px Arial;letter-spacing:4px;margin-top:3px}
+.links{display:flex;gap:25px;font:12px Arial}.links a:hover,.links .active{color:var(--gold)}
+.hero{max-width:1220px;margin:auto;padding:65px 25px 52px;text-align:center}
+.kicker{font:10px Arial;letter-spacing:4px;color:var(--gold)}
+h1{font-size:clamp(40px,6vw,70px);font-weight:400;line-height:1.05;color:var(--cream);margin:17px 0 14px}
+h1 em{color:var(--gold);font-style:italic}.hero p{max-width:680px;margin:0 auto;color:var(--muted);font:14px/1.9 Arial}
+.rule{width:65px;height:2px;background:var(--gold);margin:24px auto}
+.band{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:linear-gradient(100deg,#211522,#120d15);padding:25px;text-align:center}
+.band strong{display:block;color:var(--gold);font-size:23px;font-weight:400}.band span{color:var(--muted);font:12px/1.8 Arial}
+main{max-width:1220px;margin:auto;padding:45px 25px 70px}
+.heading{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:20px}
+.heading h2{margin:0;color:var(--cream);font-size:30px;font-weight:400}.heading p{margin:5px 0 0;color:var(--muted);font:12px Arial}
+.count{color:var(--gold);font:10px Arial;letter-spacing:2px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:25px}
+.filter{border:1px solid var(--line);background:transparent;color:var(--muted);padding:9px 14px;border-radius:30px;font:11px Arial;cursor:pointer}
+.filter:hover,.filter.active{background:var(--gold);border-color:var(--gold);color:#160e16}
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.card{background:linear-gradient(145deg,#241927,#151019);border:1px solid var(--line);border-radius:11px;overflow:hidden;transition:.25s}
+.card:hover{transform:translateY(-5px);border-color:var(--gold);box-shadow:0 18px 40px #0008}.card[hidden]{display:none}
+.photo{height:270px;display:block;position:relative;overflow:hidden;background:#1b1420}
+.photo img{width:100%;height:100%;display:block;object-fit:cover;transition:transform .5s}
+.card:hover .photo img{transform:scale(1.055)}
+.photo-label,.zoom{position:absolute;background:#0b080dcc;border:1px solid #d9b77580;color:var(--cream);font:9px Arial;letter-spacing:1.3px;padding:8px 10px}
+.photo-label{top:13px;left:13px}.zoom{right:13px;bottom:13px}
+.details{padding:18px 19px}.meta{display:flex;justify-content:space-between;gap:8px;color:var(--gold);font:9px Arial;letter-spacing:1.4px}
+.details h2{font-size:22px;font-weight:400;color:var(--cream);margin:9px 0 5px}
+.details p{min-height:42px;margin:0;color:var(--muted);font:12px/1.7 Arial}
+.enquire{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);margin-top:16px;padding-top:13px;color:var(--gold);font:10px Arial;letter-spacing:.5px}
+.note{max-width:1170px;margin:0 auto 55px;padding:0 25px}.note div{padding:21px 24px;border:1px solid var(--line);border-radius:10px;background:#17101a}
+.note h3{margin:0 0 7px;color:var(--gold);font-size:20px;font-weight:400}.note p{margin:0;color:var(--muted);font:11px/1.8 Arial}
+.cta{text-align:center;padding:52px 20px;background:linear-gradient(#160e19,#0b080d);border-top:1px solid var(--line)}
+.cta h2{font-size:29px;font-weight:400;color:var(--cream);margin:0}.cta p{color:var(--muted);font:12px Arial}
+.cta a{display:inline-block;margin-top:12px;padding:13px 22px;background:linear-gradient(120deg,#a82450,#542044);border:1px solid var(--gold);font:10px Arial;letter-spacing:1px}
+footer{text-align:center;padding:22px;background:#080609;border-top:1px solid var(--line);font:10px Arial;color:var(--muted)}footer b{color:var(--gold)}
+@media(max-width:850px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:570px){nav{padding:12px 14px}.brand{font-size:12px}.links{gap:10px;font-size:10px;flex-wrap:wrap;justify-content:flex-end}.hero{padding:45px 18px}.gallery{grid-template-columns:1fr}main{padding:35px 15px 50px}.photo{height:255px}.heading{display:block}.count{display:block;margin-top:10px}.note{padding:0 15px}}
+</style></head><body>
+<header><nav><a class="brand" href="index.html">CEYLON SPINEL<small>SRI LANKA</small></a>
+<div class="links"><a href="index.html">Home</a><a class="active" href="collection.html">Collection</a><a href="index.html#heritage">Heritage</a><a href="index.html#contact">Contact</a></div></nav></header>
+<section class="hero"><div class="kicker">A CEYLON GEMSTONE EXPERIENCE</div>
+<h1>The Art of <em>Spinel Colour</em></h1><div class="rule"></div>
+<p>Explore a curated spectrum of spinel-inspired colours. Each card features its own individual gemstone image, designed to bring the colour and brilliance of the stone to life.</p></section>
+<section class="band"><strong>One gemstone. A remarkable spectrum.</strong><span>Discover the colour character that speaks to you.</span></section>
+<main><div class="heading"><div><h2>Explore the Collection</h2><p>Choose a colour family to discover its gemstone visual.</p></div><div class="count">12 COLOUR PRESENTATIONS · YELLOW NOT LISTED</div></div>
+<div class="filters" aria-label="Filter colours">
+<button class="filter active" data-filter="all">All colours</button>
+<button class="filter" data-filter="Red &amp; Pink">Red & Pink</button>
+<button class="filter" data-filter="Purple &amp; Violet">Purple & Violet</button>
+<button class="filter" data-filter="Blue">Blue</button>
+<button class="filter" data-filter="Warm Tones">Warm tones</button>
+<button class="filter" data-filter="Green">Green</button>
+<button class="filter" data-filter="Mauve &amp; Grey">Mauve & Grey</button>
+<button class="filter" data-filter="Dark &amp; Neutral">Dark & Neutral</button></div>
+<section class="gallery" aria-label="Spinel colours">
+
+      <article class="card" data-group="Red &amp; Pink">
+        <a class="photo" href="images/ruby-red.webp" target="_blank" rel="noopener">
+          <img src="images/ruby-red.webp" alt="AI-created realistic faceted ruby red spinel concept image" loading="lazy">
+          <span class="photo-label">SPINEL · RUBY RED</span>
+          <span class="zoom">VIEW ↗</span>
+        </a>
+        <div class="details">
+          <div class="meta"><span>RUBY RED</span><span>CEYLON SPINEL</span></div>
+          <h2>Ruby Red Spinel</h2><p>Rich ruby-red colour concept.</p>
+          <a class="enquire" href="https://wa.me/94767158776?text=Hello%20Ceylon%20Spinel%2C%20I%20would%20like%20to%20enquire%20about%20Ruby%20Red%20Spinel.">ENQUIRE ABOUT THIS COLOUR <b>↗</b></a>
+        </div>
+      </article>
+
+      <article class="card" data-group="Red &amp; Pink">
+        <a class="photo" href="images/pink.webp" target="_blank" rel="noopener">
+          <img src="images/pink.webp" alt="AI-created realistic faceted pink spinel concept image" loading="lazy">
+          <span class="photo-label">SPINEL · PINK</span>
+          <span class="zoom">VIEW ↗</span>
+        </a>
+        <div class="details">
+          <div class="meta"><span>PINK</span><span>CEYLON SPINEL</span></div>
+          <h2>Pink Spinel</h2><p>Rose-pink colour concept.</p>
+          <a class="enquire" href="https://wa.me/94767158776?text=Hello%20Ceylon%20Spinel%2C%20I%20would%20like%20to%20enquire%20about%20Pink%20Spinel.">ENQUIRE ABOUT THIS COLOUR <b>↗</b></a>
+        </div>
+      </article>
+
+      <article class="card" data-group="Purple &amp; Violet">
+        <a class="photo" href="images/purple.webp" target="_blank" rel="noopener">
+          <img src="images/purple.webp" alt="AI-created realistic faceted purple spinel concept image" loading="lazy">
+          <span class="photo-label">SPINEL · PURPLE</span>
+          <span class="zoom">VIEW ↗</span>
+        </a>
+        <div class="details">
+          <div class="meta"><span>PURPLE</span><span>CEYLON SPINEL</span></div>
+          <h2>Purple Spinel</h2><p>Violet and plum colour concept.</p>
+          <a class="enquire" href="https://wa.me/94767158776?text=Hello%20Ceylon%20Spinel%2C%20I%20would%20like%20to%20enquire%20about%20Purple%20Spinel.">ENQUIRE ABOUT THIS COLOUR <b>↗</b></a>
+        </div>
+      </article>
+
+      <article class="card" data-group="Blue">
+        <a class="photo" href="images/blue.webp" target="_blank" rel="noopener">
+          <img src="images/blue.webp" alt="AI-created realistic faceted blue spinel concept image" loading="lazy">
+          <span class="photo-label">SPINEL · BLUE</span>
+          <span class="zoom">VIEW ↗</span>
+        </a>
+        <div class="details">
+          <div class="meta"><span>BLUE</span><span>CEYLON SPINEL</span></div>
+          <h2>Blue Spinel</h2><p>Cool blue colour concept.</p>
+          <a class="enquire" href="https://wa.me/94767158776?text=Hello%20Ceylon%20Spinel%2C%20I%20would%20like%20to%20enquire%20about%20Blue%20Spinel.">ENQUIRE ABOUT THIS COLOUR <b>↗</b></a>
+        </div>
+      </article>
+
+      <article class="card" data-group="Blue">
+        <a class="photo" href="images/cobalt-blue.webp" target="_blank" rel="noopener">
+          <img src="images/cobalt-blue.webp" alt="AI-created realistic faceted cobalt blue spinel concept image" loading="lazy">
+          <span class="photo-label">SPINEL · COBALT BLUE</span>
+          <span class="zoom">VIEW ↗</span>
+        </a>
+        <div class="details">
+          <div class="meta"><span>COBALT BLUE</span><span>CEYLON SPINEL</span></div>
+          <h2>Cobalt Blue Spinel</h2><p>Saturated cobalt-blue colour concept; colour alone does not prove cobalt content.</p>
+          <a class="enquire" href="https://wa.me/94767158776?text=Hello%20Ceylon%20Spinel%2C%20I%20would%20like%20to%20enquire%20about%20Cobalt%20Blue%20Spinel.">ENQUIRE ABOUT THIS COLOUR <b>↗</b></a>
+        </div>
+      </article>
+
+      <article class="card" data-group="Warm Tones">
+        <a class="photo" href="images/orange.webp" target="_blank" rel="noopener">
+          <img src="images/orange.webp" alt="AI-created realistic faceted orange spinel concept image" loading="lazy">
+          <span class="photo-label">SPINEL · ORANGE</span>
+          <span class="zoom">VIEW ↗</span>
+        </a>
+        <div class="details">
+          <div class="meta"><span>ORANGE</span><span>CEYLON SPINEL</span></div>
+          <h2>Orange Spinel</h2><p>Warm orange colour concept.</p>
+          <a class="enquire" href="https://wa.me/94767158776?text=Hello%20Ceylon%20Spinel%2C%20I%20would%20like%20to%20enquire%20about%20Orange%20Spinel.">ENQUIRE ABOUT THIS COLOUR <b>↗</b></a>
+        </div>
+      </article>
+
+      <article class="card" data-group="Warm Tones">
+        <a class="photo" href="images/reddish-brown.webp" target="_blank" rel="noopener">
+          <img src="images/reddish-brown.webp" alt="AI-created realistic faceted reddish brown spinel concept image" loading="lazy">
+          <span class="photo-label">SPINEL · REDDISH BROWN</span>
+          <span class="zoom">VIEW ↗</span>
+        </a>
+        <div class="details">
+          <div class="meta"><span>REDDISH BROWN</span><span>CEYLON SPINEL</span></div>
+          <h2>Reddish Brown Spinel</h2><p>Earthy reddish-brown colour concept.</p>
+          <a class="enquire" href="https://wa.me/94767158776?text=Hello%20Ceylon%20Spinel%2C%20I%20would%20like%20to%20enquire%20about%20Reddish%20Brown%20Spinel.">ENQUIRE ABOUT THIS COLOUR <b>↗</b></a>
+        </div>
+      </article>
+
+      <article class="card" data-group="Green">
+        <a class="photo" href="images/green.webp" target="_blank" rel="noopener">
+          <img src="images/green.webp" alt="AI-created realistic faceted green spinel concept image" loading="lazy">
+          <span class="photo-label">SPINEL · GREEN</span>
+          <span class="zoom">VIEW ↗</span>
+        </a>
+        <div class="details">
+          <div class="meta"><span>GREEN</span><span>CEYLON SPINEL</span></div>
+          <h2>Green Spinel</h2><p>Rich green colour concept.</p>
+          <a class="enquire" href="https://wa.me/94767158776?text=Hello%20Ceylon%20Spinel%2C%20I%20would%20like%20to%20enquire%20about%20Green%20Spinel.">ENQUIRE ABOUT THIS COLOUR <b>↗</b></a>
+        </div>
+      </article>
+
+      <article class="card" data-group="Green">
+        <a class="photo" href="images/bluish-green.webp" target="_blank" rel="noopener">
+          <img src="images/bluish-green.webp" alt="AI-created realistic faceted bluish green spinel concept image" loading="lazy">
+          <span class="photo-label">SPINEL · BLUISH GREEN</span>
+          <span class="zoom">VIEW ↗</span>
+        </a>
+        <div class="details">
+          <div class="meta"><span>BLUISH GREEN</span><span>CEYLON SPINEL</span></div>
+          <h2>Bluish Green Spinel</h2><p>Blue-green colour concept.</p>
+          <a class="enquire" href="https://wa.me/94767158776?text=Hello%20Ceylon%20Spinel%2C%20I%20would%20like%20to%20enquire%20about%20Bluish%20Green%20Spinel.">ENQUIRE ABOUT THIS COLOUR <b>↗</b></a>
+        </div>
+      </article>
+
+      <article class="card" data-group="Mauve &amp; Grey">
+        <a class="photo" href="images/mauve.webp" target="_blank" rel="noopener">
+          <img src="images/mauve.webp" alt="AI-created realistic faceted mauve spinel concept image" loading="lazy">
+          <span class="photo-label">SPINEL · MAUVE</span>
+          <span class="zoom">VIEW ↗</span>
+        </a>
+        <div class="details">
+          <div class="meta"><span>MAUVE</span><span>CEYLON SPINEL</span></div>
+          <h2>Mauve Spinel</h2><p>Soft mauve colour concept.</p>
+          <a class="enquire" href="https://wa.me/94767158776?text=Hello%20Ceylon%20Spinel%2C%20I%20would%20like%20to%20enquire%20about%20Mauve%20Spinel.">ENQUIRE ABOUT THIS COLOUR <b>↗</b></a>
+        </div>
+      </article>
+
+      <article class="card" data-group="Dark &amp; Neutral">
+        <a class="photo" href="images/black.webp" target="_blank" rel="noopener">
+          <img src="images/black.webp" alt="AI-created realistic faceted black spinel concept image" loading="lazy">
+          <span class="photo-label">SPINEL · BLACK</span>
+          <span class="zoom">VIEW ↗</span>
+        </a>
+        <div class="details">
+          <div class="meta"><span>BLACK</span><span>CEYLON SPINEL</span></div>
+          <h2>Black Spinel</h2><p>Deep black colour concept.</p>
+          <a class="enquire" href="https://wa.me/94767158776?text=Hello%20Ceylon%20Spinel%2C%20I%20would%20like%20to%20enquire%20about%20Black%20Spinel.">ENQUIRE ABOUT THIS COLOUR <b>↗</b></a>
+        </div>
+      </article>
+
+      <article class="card" data-group="Dark &amp; Neutral">
+        <a class="photo" href="images/colourless.webp" target="_blank" rel="noopener">
+          <img src="images/colourless.webp" alt="AI-created realistic faceted colourless spinel concept image" loading="lazy">
+          <span class="photo-label">SPINEL · COLOURLESS</span>
+          <span class="zoom">VIEW ↗</span>
+        </a>
+        <div class="details">
+          <div class="meta"><span>COLOURLESS</span><span>CEYLON SPINEL</span></div>
+          <h2>Colourless Spinel</h2><p>Clear colourless colour concept.</p>
+          <a class="enquire" href="https://wa.me/94767158776?text=Hello%20Ceylon%20Spinel%2C%20I%20would%20like%20to%20enquire%20about%20Colourless%20Spinel.">ENQUIRE ABOUT THIS COLOUR <b>↗</b></a>
+        </div>
+      </article>
+</section></main>
+<section class="note"><div><h3>About these gemstone images</h3><p>These are AI-created, realistic gemstone-style concept images, not photographs of actual stock. They illustrate the requested colour families. Actual spinel appearance varies by stone. Please request current stone photographs and gemmological documentation before making a purchase. Yellow is omitted as you indicated it is not currently available.</p></div></section>
+<section class="cta"><h2>Find Your Favourite Spinel Colour</h2><p>Ask Ceylon Spinel Sri Lanka about stones currently available in your preferred colour.</p>
+<a href="https://wa.me/94767158776?text=Hello%20Ceylon%20Spinel%2C%20I%20would%20like%20to%20enquire%20about%20your%20colour%20collection.">ENQUIRE ABOUT THE COLLECTION ↗</a></section>
+<footer>© <b>CEYLON SPINEL SRI LANKA</b> · All Rights Reserved.</footer>
+<script>
+const buttons=[...document.querySelectorAll('.filter')],cards=[...document.querySelectorAll('.card')];
+buttons.forEach(button=>button.addEventListener('click',()=>{buttons.forEach(b=>b.classList.toggle('active',b===button));const f=button.dataset.filter;cards.forEach(card=>card.hidden=f!=='all'&&card.dataset.group!==f)}));
+</script></body></html>
