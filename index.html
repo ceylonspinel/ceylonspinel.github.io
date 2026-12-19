@@ -372,7 +372,58 @@ footer span {
 .whatsapp-float:hover {
   background: #159b53;
 }
+.identity-section {
+  background: #100b10;
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+}
 
+.identity-section h2 {
+  color: #d9b76e;
+  font-family: Georgia, serif;
+  font-size: 38px;
+}
+
+.identity-section p {
+  color: #ddd;
+  margin-bottom: 35px;
+}
+
+.identity-slider {
+  position: relative;
+  max-width: 850px;
+  margin: auto;
+  overflow: hidden;
+  border-radius: 15px;
+}
+
+.slides {
+  display: flex;
+  transition: transform 0.7s ease;
+}
+
+.slides img {
+  width: 100%;
+  flex: 0 0 100%;
+  object-fit: contain;
+  max-height: 500px;
+}
+
+.identity-slider button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #b89450;
+  color: white;
+  border: none;
+  padding: 12px 17px;
+  cursor: pointer;
+  border-radius: 50%;
+}
+
+.prev { left: 15px; }
+.next { right: 15px; }
 /* Mobile */
 
 @media(max-width:700px) {
@@ -470,6 +521,23 @@ footer span {
          alt="Ceylon Spinel Sri Lanka">
   </div>
 
+</section>
+<section class="identity-section">
+  <h2>Welcome to Our Community</h2>
+  <div class="gold-line"></div>
+  <p>Please follow our other social media platforms
+     of Ceylon Spinel Sri Lanka.</p>
+
+  <div class="identity-slider">
+    <div class="slides">
+      <img src="images/ceylon_spinel_cover.jpeg" alt="Ceylon Spinel">
+      <img src="images/Ceylon Spinel Luxury YouTube Branding.png" alt="Ceylon Spinel">
+      <img src="images/Ceylon Spinel Luxury Gemstone Branding.png" alt="Ceylon Spinel">
+    </div>
+
+    <button class="prev" onclick="moveSlide(-1)">❮</button>
+    <button class="next" onclick="moveSlide(1)">❯</button>
+  </div>
 </section>
 
 <!-- COLLECTION -->
@@ -672,6 +740,26 @@ footer span {
 document.getElementById("year").textContent =
   new Date().getFullYear();
 </script>
+<script>
+    let currentSlide = 0;
 
+    const slides = document.querySelector(".slides");
+    const totalSlides = document.querySelectorAll(".slides img").length;
+
+    function showSlide() {
+    slides.style.transform =
+        `translateX(-${currentSlide * 100}%)`;
+    }
+
+    function moveSlide(direction) {
+    currentSlide =
+        (currentSlide + direction + totalSlides) % totalSlides;
+    showSlide();
+    }
+
+    setInterval(() => {
+    moveSlide(1);
+    }, 5000);
+</script>
 </body>
 </html>
