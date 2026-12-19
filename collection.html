@@ -42,8 +42,97 @@ main{max-width:1220px;margin:auto;padding:45px 25px 70px}
 .cta h2{font-size:29px;font-weight:400;color:var(--cream);margin:0}.cta p{color:var(--muted);font:12px Arial}
 .cta a{display:inline-block;margin-top:12px;padding:13px 22px;background:linear-gradient(120deg,#a82450,#542044);border:1px solid var(--gold);font:10px Arial;letter-spacing:1px}
 footer{text-align:center;padding:22px;background:#080609;border-top:1px solid var(--line);font:10px Arial;color:var(--muted)}footer b{color:var(--gold)}
-@media(max-width:850px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:570px){nav{padding:12px 14px}.brand{font-size:12px}.links{gap:10px;font-size:10px;flex-wrap:wrap;justify-content:flex-end}.hero{padding:45px 18px}.gallery{grid-template-columns:1fr}main{padding:35px 15px 50px}.photo{height:255px}.heading{display:block}.count{display:block;margin-top:10px}.note{padding:0 15px}}
+
+/* Mobile Responsive Improvements */
+
+@media (max-width: 700px) {
+
+  .nav {
+    flex-direction: column;
+    gap: 12px;
+    padding: 12px 15px;
+  }
+
+  .brand-title {
+    font-size: 16px;
+  }
+
+  .nav-links {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px 18px;
+    font-size: 13px;
+  }
+
+  .cover {
+    min-height: 480px;
+    grid-template-columns: 1fr;
+    padding: 55px 20px;
+    text-align: center;
+  }
+
+  .cover-content {
+    grid-column: 1;
+    text-align: center;
+  }
+
+  .cover h1 {
+    font-size: clamp(30px, 8vw, 42px);
+    line-height: 1.2;
+  }
+
+  .cover p {
+    font-size: 15px;
+  }
+
+  section {
+    padding: 45px 18px;
+  }
+
+  .section-title h2 {
+    font-size: 27px;
+  }
+
+  .logo-box {
+    max-width: 300px;
+    padding: 18px;
+  }
+
+  .grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .heritage-inner {
+    padding: 45px 18px;
+  }
+
+  .card {
+    padding: 22px;
+  }
+
+  .whatsapp-float {
+    right: 14px;
+    bottom: 14px;
+    padding: 11px 15px;
+    font-size: 12px;
+  }
+
+}
+
+@media (max-width: 380px) {
+
+  .nav-links {
+    gap: 8px 12px;
+    font-size: 12px;
+  }
+
+  .section-title h2 {
+    font-size: 24px;
+  }
+
+}
+
 </style></head><body>
 <header><nav><a class="brand" href="index.html">CEYLON SPINEL<small>SRI LANKA</small></a>
 <div class="links"><a href="index.html">Home</a><a class="active" href="collection.html">Collection</a><a href="index.html#heritage">Heritage</a><a href="index.html#contact">Contact</a></div></nav></header>
